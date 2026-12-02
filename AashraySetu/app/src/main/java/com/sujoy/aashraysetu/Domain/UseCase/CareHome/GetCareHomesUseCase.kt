@@ -1,0 +1,10 @@
+package com.sujoy.aashraysetu.Domain.UseCase.CareHome
+
+import com.sujoy.aashraysetu.Domain.repo.CareHomeRepo
+import javax.inject.Inject
+
+class GetCareHomesUseCase @Inject constructor(
+    private val careHomeRepo: CareHomeRepo
+) {
+    operator fun invoke() = careHomeRepo.getCareHomes()
+}
